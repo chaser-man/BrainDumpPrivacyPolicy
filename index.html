@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BrainDump Privacy Policy</title>
+    <meta name="description" content="Privacy policy for the BrainDump journaling app." />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --fg: #0f172a; /* slate-900 */
+        --muted: #475569; /* slate-600 */
+        --border: #e2e8f0; /* slate-200 */
+        --accent: #6366f1; /* indigo-500 */
+        --accent-fg: #ffffff;
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        background: var(--bg);
+        color: var(--fg);
+        line-height: 1.65;
+      }
+      header {
+        border-bottom: 1px solid var(--border);
+        background: #fafafa;
+      }
+      .container {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .logo {
+        width: 36px;
+        height: 36px;
+        display: grid;
+        place-items: center;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #60a5fa 0%, #a78bfa 100%);
+        color: #fff;
+        font-weight: 700;
+      }
+      h1 { font-size: 28px; margin: 0; }
+      h2 { font-size: 20px; margin: 24px 0 8px; }
+      p, li { color: var(--muted); }
+      .card {
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 18px 20px;
+        margin-top: 16px;
+        background: #fff;
+      }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      footer {
+        border-top: 1px solid var(--border);
+        margin-top: 36px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container brand">
+        <div class="logo" aria-hidden="true">BD</div>
+        <div>
+          <h1>Privacy Policy</h1>
+          <p>Effective date: <span id="effective"></span></p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Overview</h2>
+        <p>BrainDump is a simple, private journaling app. We respect your privacy and design the app to collect as little data as possible.</p>
+      </section>
+
+      <section class="card">
+        <h2>Data We Collect</h2>
+        <ul>
+          <li><strong>Journal Entries</strong>: Your entries (text, title, and mood) are stored locally on your device using Apple's SwiftData.</li>
+          <li><strong>No Accounts</strong>: BrainDump does not require an account and does not collect personal identifiers.</li>
+          <li><strong>No Analytics</strong>: We do not use third-party analytics or tracking SDKs.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Optional Cloud Features</h2>
+        <p>Currently, BrainDump stores data on-device only. If we introduce optional features like iCloud sync in the future, we will update this policy to describe how data is synced via Apple's services and provide in-app controls.</p>
+      </section>
+
+      <section class="card">
+        <h2>How We Use Your Data</h2>
+        <p>Your data remains on your device and is used solely to provide app functionality (creating, viewing, editing, and searching entries).</p>
+      </section>
+
+      <section class="card">
+        <h2>Data Security</h2>
+        <p>Entries are stored using iOS data protection on your device. We recommend keeping your device updated and secured with a passcode, Face ID, or Touch ID.</p>
+      </section>
+
+      <section class="card">
+        <h2>Data Retention and Deletion</h2>
+        <p>Your entries remain on your device until you delete them. Deleting the app removes app data stored on your device.</p>
+      </section>
+
+      <section class="card">
+        <h2>Children's Privacy</h2>
+        <p>BrainDump is not directed to children under 13. We do not knowingly collect personal information from children.</p>
+      </section>
+
+      <section class="card">
+        <h2>Changes to This Policy</h2>
+        <p>We may update this policy to reflect app changes or legal requirements. We will post updates on this page and revise the effective date.</p>
+      </section>
+
+      <section class="card">
+        <h2>Contact</h2>
+        <p>If you have questions about this policy, contact us at <a href="mailto:nielsen.chase@icloud.com">nielsen.chase@icloud.com</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>&copy; <span id="year"></span> BrainDump. All rights reserved. <a href="Support.html">Support</a></p>
+      </div>
+    </footer>
+
+    <script>
+      const now = new Date();
+      document.getElementById('year').textContent = now.getFullYear();
+      document.getElementById('effective').textContent = now.toLocaleDateString();
+    </script>
+  </body>
+  </html>
+
+
